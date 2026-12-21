@@ -1,0 +1,680 @@
+{
+  "map": "L_Moda0417",
+  "radius": 33.99907684326172,
+  "half": 96.0,
+  "trace": "Visibility, standing capsule z +5, dynamic actors excluded",
+  "checks": [
+    {
+      "floor": 1,
+      "wing": "north",
+      "section": "bed_to_corridor",
+      "blocked": []
+    },
+    {
+      "floor": 1,
+      "wing": "north",
+      "section": "console",
+      "blocked": []
+    },
+    {
+      "floor": 1,
+      "wing": "north",
+      "section": "balcony",
+      "blocked": []
+    },
+    {
+      "floor": 1,
+      "wing": "north",
+      "section": "bathroom",
+      "blocked": []
+    },
+    {
+      "floor": 1,
+      "wing": "north",
+      "section": "kitchen",
+      "blocked": []
+    },
+    {
+      "floor": 1,
+      "wing": "south",
+      "section": "bed_to_corridor",
+      "blocked": []
+    },
+    {
+      "floor": 1,
+      "wing": "south",
+      "section": "console",
+      "blocked": []
+    },
+    {
+      "floor": 1,
+      "wing": "south",
+      "section": "balcony",
+      "blocked": []
+    },
+    {
+      "floor": 1,
+      "wing": "south",
+      "section": "bathroom",
+      "blocked": []
+    },
+    {
+      "floor": 1,
+      "wing": "south",
+      "section": "kitchen",
+      "blocked": []
+    },
+    {
+      "floor": 2,
+      "wing": "north",
+      "section": "bed_to_corridor",
+      "blocked": []
+    },
+    {
+      "floor": 2,
+      "wing": "north",
+      "section": "console",
+      "blocked": []
+    },
+    {
+      "floor": 2,
+      "wing": "north",
+      "section": "balcony",
+      "blocked": []
+    },
+    {
+      "floor": 2,
+      "wing": "north",
+      "section": "bathroom",
+      "blocked": []
+    },
+    {
+      "floor": 2,
+      "wing": "north",
+      "section": "kitchen",
+      "blocked": []
+    },
+    {
+      "floor": 2,
+      "wing": "south",
+      "section": "bed_to_corridor",
+      "blocked": []
+    },
+    {
+      "floor": 2,
+      "wing": "south",
+      "section": "console",
+      "blocked": []
+    },
+    {
+      "floor": 2,
+      "wing": "south",
+      "section": "balcony",
+      "blocked": []
+    },
+    {
+      "floor": 2,
+      "wing": "south",
+      "section": "bathroom",
+      "blocked": []
+    },
+    {
+      "floor": 2,
+      "wing": "south",
+      "section": "kitchen",
+      "blocked": []
+    },
+    {
+      "floor": 3,
+      "wing": "north",
+      "section": "bed_to_corridor",
+      "blocked": []
+    },
+    {
+      "floor": 3,
+      "wing": "north",
+      "section": "console",
+      "blocked": []
+    },
+    {
+      "floor": 3,
+      "wing": "north",
+      "section": "balcony",
+      "blocked": []
+    },
+    {
+      "floor": 3,
+      "wing": "north",
+      "section": "bathroom",
+      "blocked": []
+    },
+    {
+      "floor": 3,
+      "wing": "north",
+      "section": "kitchen",
+      "blocked": []
+    },
+    {
+      "floor": 3,
+      "wing": "south",
+      "section": "bed_to_corridor",
+      "blocked": []
+    },
+    {
+      "floor": 3,
+      "wing": "south",
+      "section": "console",
+      "blocked": []
+    },
+    {
+      "floor": 3,
+      "wing": "south",
+      "section": "balcony",
+      "blocked": []
+    },
+    {
+      "floor": 3,
+      "wing": "south",
+      "section": "bathroom",
+      "blocked": []
+    },
+    {
+      "floor": 3,
+      "wing": "south",
+      "section": "kitchen",
+      "blocked": []
+    },
+    {
+      "floor": 4,
+      "wing": "north",
+      "section": "bed_to_corridor",
+      "blocked": []
+    },
+    {
+      "floor": 4,
+      "wing": "north",
+      "section": "console",
+      "blocked": []
+    },
+    {
+      "floor": 4,
+      "wing": "north",
+      "section": "balcony",
+      "blocked": []
+    },
+    {
+      "floor": 4,
+      "wing": "north",
+      "section": "bathroom",
+      "blocked": []
+    },
+    {
+      "floor": 4,
+      "wing": "north",
+      "section": "kitchen",
+      "blocked": []
+    },
+    {
+      "floor": 4,
+      "wing": "south",
+      "section": "bed_to_corridor",
+      "blocked": []
+    },
+    {
+      "floor": 4,
+      "wing": "south",
+      "section": "console",
+      "blocked": []
+    },
+    {
+      "floor": 4,
+      "wing": "south",
+      "section": "balcony",
+      "blocked": []
+    },
+    {
+      "floor": 4,
+      "wing": "south",
+      "section": "bathroom",
+      "blocked": []
+    },
+    {
+      "floor": 4,
+      "wing": "south",
+      "section": "kitchen",
+      "blocked": []
+    },
+    {
+      "floor": 5,
+      "wing": "north",
+      "section": "bed_to_corridor",
+      "blocked": []
+    },
+    {
+      "floor": 5,
+      "wing": "north",
+      "section": "console",
+      "blocked": []
+    },
+    {
+      "floor": 5,
+      "wing": "north",
+      "section": "balcony",
+      "blocked": []
+    },
+    {
+      "floor": 5,
+      "wing": "north",
+      "section": "bathroom",
+      "blocked": []
+    },
+    {
+      "floor": 5,
+      "wing": "north",
+      "section": "kitchen",
+      "blocked": []
+    },
+    {
+      "floor": 5,
+      "wing": "south",
+      "section": "bed_to_corridor",
+      "blocked": []
+    },
+    {
+      "floor": 5,
+      "wing": "south",
+      "section": "console",
+      "blocked": []
+    },
+    {
+      "floor": 5,
+      "wing": "south",
+      "section": "balcony",
+      "blocked": []
+    },
+    {
+      "floor": 5,
+      "wing": "south",
+      "section": "bathroom",
+      "blocked": []
+    },
+    {
+      "floor": 5,
+      "wing": "south",
+      "section": "kitchen",
+      "blocked": []
+    },
+    {
+      "floor": 6,
+      "wing": "north",
+      "section": "bed_to_corridor",
+      "blocked": []
+    },
+    {
+      "floor": 6,
+      "wing": "north",
+      "section": "console",
+      "blocked": []
+    },
+    {
+      "floor": 6,
+      "wing": "north",
+      "section": "balcony",
+      "blocked": []
+    },
+    {
+      "floor": 6,
+      "wing": "north",
+      "section": "bathroom",
+      "blocked": []
+    },
+    {
+      "floor": 6,
+      "wing": "north",
+      "section": "kitchen",
+      "blocked": []
+    },
+    {
+      "floor": 6,
+      "wing": "south",
+      "section": "bed_to_corridor",
+      "blocked": []
+    },
+    {
+      "floor": 6,
+      "wing": "south",
+      "section": "console",
+      "blocked": []
+    },
+    {
+      "floor": 6,
+      "wing": "south",
+      "section": "balcony",
+      "blocked": []
+    },
+    {
+      "floor": 6,
+      "wing": "south",
+      "section": "bathroom",
+      "blocked": []
+    },
+    {
+      "floor": 6,
+      "wing": "south",
+      "section": "kitchen",
+      "blocked": []
+    },
+    {
+      "floor": 7,
+      "wing": "north",
+      "section": "bed_to_corridor",
+      "blocked": []
+    },
+    {
+      "floor": 7,
+      "wing": "north",
+      "section": "console",
+      "blocked": []
+    },
+    {
+      "floor": 7,
+      "wing": "north",
+      "section": "balcony",
+      "blocked": []
+    },
+    {
+      "floor": 7,
+      "wing": "north",
+      "section": "bathroom",
+      "blocked": []
+    },
+    {
+      "floor": 7,
+      "wing": "north",
+      "section": "kitchen",
+      "blocked": []
+    },
+    {
+      "floor": 7,
+      "wing": "south",
+      "section": "bed_to_corridor",
+      "blocked": []
+    },
+    {
+      "floor": 7,
+      "wing": "south",
+      "section": "console",
+      "blocked": []
+    },
+    {
+      "floor": 7,
+      "wing": "south",
+      "section": "balcony",
+      "blocked": []
+    },
+    {
+      "floor": 7,
+      "wing": "south",
+      "section": "bathroom",
+      "blocked": []
+    },
+    {
+      "floor": 7,
+      "wing": "south",
+      "section": "kitchen",
+      "blocked": []
+    },
+    {
+      "floor": 8,
+      "wing": "north",
+      "section": "bed_to_corridor",
+      "blocked": []
+    },
+    {
+      "floor": 8,
+      "wing": "north",
+      "section": "console",
+      "blocked": []
+    },
+    {
+      "floor": 8,
+      "wing": "north",
+      "section": "balcony",
+      "blocked": []
+    },
+    {
+      "floor": 8,
+      "wing": "north",
+      "section": "bathroom",
+      "blocked": []
+    },
+    {
+      "floor": 8,
+      "wing": "north",
+      "section": "kitchen",
+      "blocked": []
+    },
+    {
+      "floor": 8,
+      "wing": "south",
+      "section": "bed_to_corridor",
+      "blocked": []
+    },
+    {
+      "floor": 8,
+      "wing": "south",
+      "section": "console",
+      "blocked": []
+    },
+    {
+      "floor": 8,
+      "wing": "south",
+      "section": "balcony",
+      "blocked": []
+    },
+    {
+      "floor": 8,
+      "wing": "south",
+      "section": "bathroom",
+      "blocked": []
+    },
+    {
+      "floor": 8,
+      "wing": "south",
+      "section": "kitchen",
+      "blocked": []
+    },
+    {
+      "floor": 9,
+      "wing": "north",
+      "section": "bed_to_corridor",
+      "blocked": []
+    },
+    {
+      "floor": 9,
+      "wing": "north",
+      "section": "console",
+      "blocked": []
+    },
+    {
+      "floor": 9,
+      "wing": "north",
+      "section": "balcony",
+      "blocked": []
+    },
+    {
+      "floor": 9,
+      "wing": "north",
+      "section": "bathroom",
+      "blocked": []
+    },
+    {
+      "floor": 9,
+      "wing": "north",
+      "section": "kitchen",
+      "blocked": []
+    },
+    {
+      "floor": 9,
+      "wing": "south",
+      "section": "bed_to_corridor",
+      "blocked": []
+    },
+    {
+      "floor": 9,
+      "wing": "south",
+      "section": "console",
+      "blocked": []
+    },
+    {
+      "floor": 9,
+      "wing": "south",
+      "section": "balcony",
+      "blocked": []
+    },
+    {
+      "floor": 9,
+      "wing": "south",
+      "section": "bathroom",
+      "blocked": []
+    },
+    {
+      "floor": 9,
+      "wing": "south",
+      "section": "kitchen",
+      "blocked": []
+    },
+    {
+      "floor": 10,
+      "wing": "north",
+      "section": "bed_to_corridor",
+      "blocked": []
+    },
+    {
+      "floor": 10,
+      "wing": "north",
+      "section": "console",
+      "blocked": []
+    },
+    {
+      "floor": 10,
+      "wing": "north",
+      "section": "balcony",
+      "blocked": []
+    },
+    {
+      "floor": 10,
+      "wing": "north",
+      "section": "bathroom",
+      "blocked": []
+    },
+    {
+      "floor": 10,
+      "wing": "north",
+      "section": "kitchen",
+      "blocked": []
+    },
+    {
+      "floor": 10,
+      "wing": "south",
+      "section": "bed_to_corridor",
+      "blocked": []
+    },
+    {
+      "floor": 10,
+      "wing": "south",
+      "section": "console",
+      "blocked": []
+    },
+    {
+      "floor": 10,
+      "wing": "south",
+      "section": "balcony",
+      "blocked": []
+    },
+    {
+      "floor": 10,
+      "wing": "south",
+      "section": "bathroom",
+      "blocked": []
+    },
+    {
+      "floor": 10,
+      "wing": "south",
+      "section": "kitchen",
+      "blocked": []
+    },
+    {
+      "floor": 11,
+      "wing": "north",
+      "section": "bed_to_corridor",
+      "blocked": []
+    },
+    {
+      "floor": 11,
+      "wing": "north",
+      "section": "console",
+      "blocked": []
+    },
+    {
+      "floor": 11,
+      "wing": "north",
+      "section": "balcony",
+      "blocked": []
+    },
+    {
+      "floor": 11,
+      "wing": "north",
+      "section": "bathroom",
+      "blocked": []
+    },
+    {
+      "floor": 11,
+      "wing": "north",
+      "section": "kitchen",
+      "blocked": []
+    },
+    {
+      "floor": 11,
+      "wing": "south",
+      "section": "bed_to_corridor",
+      "blocked": []
+    },
+    {
+      "floor": 11,
+      "wing": "south",
+      "section": "console",
+      "blocked": []
+    },
+    {
+      "floor": 11,
+      "wing": "south",
+      "section": "balcony",
+      "blocked": []
+    },
+    {
+      "floor": 11,
+      "wing": "south",
+      "section": "bathroom",
+      "blocked": []
+    },
+    {
+      "floor": 11,
+      "wing": "south",
+      "section": "kitchen",
+      "blocked": []
+    },
+    {
+      "floor": 0,
+      "wing": "north",
+      "section": "lobby",
+      "blocked": []
+    },
+    {
+      "floor": 0,
+      "wing": "south",
+      "section": "service",
+      "blocked": []
+    }
+  ]
+}

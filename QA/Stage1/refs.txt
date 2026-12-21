@@ -1,0 +1,2 @@
+/Game/DemoTemplate/_Core/MI_Intro_Colorway
+/Game/JVAD3D_ProGlass_A/Meshes/SM_Glass_Plane_1

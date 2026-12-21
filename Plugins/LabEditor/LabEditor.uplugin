@@ -1,0 +1,24 @@
+{
+  "FileVersion": 3,
+  "Version": 1,
+  "VersionName": "1",
+  "FriendlyName": "Lab Editor",
+  "EnabledByDefault": true,
+  "Modules": [
+    {
+      "Name": "LabEditor",
+      "Type": "Editor",
+      "LoadingPhase": "PostEngineInit"
+    },
+    {
+      "LoadingPhase": "PostEngineInit",
+      "Name": "LabRows",
+      "Type": "Editor"
+    },
+    {
+      "Type": "Editor",
+      "Name": "LabAI",
+      "LoadingPhase": "PostEngineInit"
+    }
+  ]
+}
