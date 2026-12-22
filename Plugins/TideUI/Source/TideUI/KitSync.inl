@@ -30,6 +30,7 @@
  alpha(5,pulse);
  int sec=int(num(f.Actor(TEXT("ShelterGameState")),TEXT("SecondsLeft"),360));
  S cause=str(p,TEXT("LastCause"));if(sec<=0)cause=en?TEXT("Time ran out"):TEXT("Süre Doldu...");
+ if(!en&&cause==TEXT("Injury"))cause=TEXT("Yaralanma");
  Label(6,cause.IsEmpty()?(en?TEXT("Evacuation failed"):TEXT("Tahliye başarısız")):cause);
  Label(7,sec<=0?(en?TEXT("The building flooded."):TEXT("Tsunami apartmanı tamamen bastı.")):(en?TEXT("Survival time    "):TEXT("Hayatta kalma süresi    "))+clock12(360-sec));return;}
  if(KitPage==6){
@@ -102,7 +103,8 @@
  auto* img=CastChecked<UImage>(Layers[24].Get());
  FSlateBrush brush;brush.DrawAs=ESlateBrushDrawType::Image;brush.TintColor=FSlateColor(fade(Blue,.55f));img->SetBrush(brush);States.Add(24,1);}
  size(24,117,water*354);move(24,1715,629-water*354);VisibleLayer(24,water>0);
- Label(203,f.Expanded?(en?TEXT("Water height   "):TEXT("Su yüksekliği   "))+S::Printf(TEXT("%.2f m"),water*36.):S());
+ if(f.Expanded&&sec>255)Label(203,(en?TEXT("Flood in   "):TEXT("Su baskınına   "))+clock12(sec-255));
+ else Label(203,f.Expanded?(en?TEXT("Water height   "):TEXT("Su yüksekliği   "))+S::Printf(TEXT("%.2f m"),water*36.):S());
  float yaw=pc->PlayerCameraManager?pc->PlayerCameraManager->GetCameraRotation().Yaw:pc->GetControlRotation().Yaw;
  int heading=FMath::RoundToInt(yaw/45.f);
  const TCHAR* dirs[]={TEXT("N"),TEXT("NE"),TEXT("E"),TEXT("SE"),TEXT("S"),TEXT("SW"),TEXT("W"),TEXT("NW")};
@@ -125,7 +127,8 @@
  if(!f.Goal.IsEmpty())lines.AddUnique(f.Goal);
  for(auto& task:f.Tasks)lines.AddUnique(task);
  S brief=str(f.Actor(TEXT("Passage")),TEXT("Brief"));
- if(!brief.IsEmpty())lines.AddUnique(brief);
+ if(!brief.IsEmpty()&&num(f.Actor(TEXT("Passage")),TEXT("HintUntil"))<=GetWorld()->GetTimeSeconds())lines.AddUnique(brief);
+ for(auto& l:lines)l.ReplaceInline(TEXT("→"),TEXT(">"));
  for(int i=0;i<3;i++){
  VisibleLayer(7+i*2,lines.IsValidIndex(i));VisibleLayer(8+i*2,lines.IsValidIndex(i));
  if(lines.IsValidIndex(i)){ImageAt(7+i*2,i==0&&done?k_Checkbox_checked:k_Checkbox_empty);Label(8+i*2,lines[i]);}}

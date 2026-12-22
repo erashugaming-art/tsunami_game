@@ -247,7 +247,7 @@ void UTideFlow::Update(){
  if(num(A,TEXT("Opening")))return;
  if(sec!=LastSec&&sec<=30&&sec>0&&(sec<=10||sec%5==0))Sound(0,sec<=10?.45f:.22f,sec<=10?1.5f:1.2f);
  LastSec=sec;
- double arrival=num(Actor(TEXT("TsunamiManager")),TEXT("ImpactDelay"),90);
+ double arrival=105.; // BP_TsunamiManager starts the flood at SecondsLeft <= 255.
  AlertOnce(0,360-sec>=arrival-15&&360-sec<arrival,TEXT("TSUNAMİ YAKLAŞIYOR"));
  AlertOnce(1,num(Actor(TEXT("TsunamiManager")),TEXT("WaterZ"))>0,TEXT("SU SEVİYESİ YÜKSELİYOR"));
  AlertOnce(2,num(Q,TEXT("ElectricalHazardActive"))!=0,TEXT("ELEKTRİK KAÇAĞI"));
@@ -277,16 +277,25 @@ void UTideFlow::Update(){
  if(num(M,TEXT("HasBanner"))||num(M,TEXT("ShowMessage"))){S msg=str(M,TEXT("Line"));if(msg.IsEmpty())msg=str(M,TEXT("Notice"));if(!msg.IsEmpty())Next=msg;}
  float v=float(num(M,TEXT("Progress")));if(v>0&&v<1&&(num(M,TEXT("Turning"))||num(M,TEXT("HasPrompt"))||num(M,TEXT("Force"))))Progress=v;
  }
- if(Prompt.IsEmpty()&&num(P,TEXT("HintUntil"))>GetWorld()->GetTimeSeconds())Prompt=str(P,TEXT("DoorHint"));
+ const double gameNow=GetWorld()->GetTimeSeconds();
+ const bool doorHint=num(Q,TEXT("HintUntil"))>gameNow;
+ if(Prompt.IsEmpty()&&doorHint)Prompt=str(Q,TEXT("DoorHint"));
+ auto* neighbors=Actor(TEXT("NPCManager"));
+ if(Talk.IsEmpty()&&num(neighbors,TEXT("SubtitleEnd"))>gameNow){
+   S line=str(neighbors,TEXT("Subtitle"));
+   if(!line.Split(TEXT("  /  "),&Speaker,&Talk)){Speaker=TEXT("Komşu");Talk=line;}
+ }
  if(Prompt.IsEmpty()){
  if(auto* F=CastField<FObjectPropertyBase>(field(P,TEXT("LookTarget")))){
  auto* O=F->GetObjectPropertyValue_InContainer(P);if(IsValid(O)){Prompt=str(O,TEXT("Prompt"));if(Prompt.IsEmpty())Prompt=TEXT("Etkileşime geç");}}
  }
  if(Talk.IsEmpty()&&num(A,TEXT("Dinle"))){Talk=str(A,TEXT("Caption"));Speaker=TEXT("ANNE");}
  if(!Next.IsEmpty()){Popup=Next;PopupEnd=Now+.3f;}
- S nextGoal=str(Q,TEXT("Brief"));if(!Tasks.IsEmpty())nextGoal=Tasks[0];
+ S nextGoal=doorHint?Goal:str(Q,TEXT("Brief"));
+ if(!Tasks.IsEmpty())nextGoal=Tasks[0];
+ if(nextGoal.IsEmpty())nextGoal=Opt[19]?TEXT("Find an escape route  /  J"):TEXT("Kaçış rotalarını incele  /  J");
  if(nextGoal!=Goal){Goal=nextGoal;GoalTime=Now;}
- bool close=num(G,TEXT("Turning"))||num(P,TEXT("PlanNo"))>0||num(Actor(TEXT("MO_Gorev")),TEXT("Speaking"))||num(P,TEXT("ElSon"))>GetWorld()->GetTimeSeconds();
+ bool close=num(G,TEXT("Turning"))||(num(P,TEXT("PlanNo"))>0&&num(P,TEXT("PlanSon"))>gameNow)||num(Actor(TEXT("MO_Gorev")),TEXT("Speaking"))||num(P,TEXT("ElSon"))>GetWorld()->GetTimeSeconds();
  Quiet=FMath::FInterpTo(Quiet,close?.05f:1.f,.04f,8.f);
 }
 
